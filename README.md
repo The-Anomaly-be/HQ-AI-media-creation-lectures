@@ -57,8 +57,8 @@ Slides de support pour une introduction en présentiel à l'utilisation de Comfy
 
 Introduction à ce qu'est un agent en IA, comment aborder le travail avec les agents IA et quelle différence il y a par rapport à un agent conversationnel typique.
 
-- [Consulter les notes de cours (.md)](./Notes de cours - L'IA avec les agents.md)
-- [Consulter les slides (.pdf)](./Slides - L'IA avec les agents.pdf)
+- [Consulter les notes de cours (.md)](./Notes_de_cours_-_L'IA_avec_les_agents.md)
+- [Consulter les slides (.pdf)](./Slides_-_L'IA_avec_les_agents.pdf)
 
 ### 200 ans de photographie: Discours à Paris, juin 2026
 
