@@ -53,6 +53,13 @@ Slides de support pour une introduction en présentiel à l'utilisation de Comfy
 - [Consulter le document .html](./Comfyui_Qwen_Image_2.1_Slides_FR.html)
 - [Voir la vidéo associée sur YouTube](les résultats des exercices seront là bientôt)
 
+### L'IA avec les agents (Slides et notes de cours)
+
+Introduction à ce qu'est un agent en IA, comment aborder le travail avec les agents IA et quelle différence il y a par rapport à un agent conversationnel typique.
+
+- [Consulter les notes de cours (.md)](./Notes de cours - L'IA avec les agents.md)
+- [Consulter les slides (.pdf)](./Slides - L'IA avec les agents.pdf)
+
 ### 200 ans de photographie: Discours à Paris, juin 2026
 
 Discours de The Anomaly à l'occasion du bicentenaire de la photographie (Invité par Zoom'art Magazine pour représenter les avancées technologiques et exposer des œuvres issues de la collection "Le photographe de l'hypothétique", International Art Gallery, Paris - Juin 2026)
